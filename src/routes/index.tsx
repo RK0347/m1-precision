@@ -1615,7 +1615,7 @@ function ImportedDivFAQ() {
             <div className="framer-1a3aqay items-start [gap:0] [place-content:flex-start] will-change-transform [opacity:1]" style={{ transform: "none" }} data-border="true">
               <div className="ssr-variant">
                 <div className="framer-9ajl54-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">What files do you need for a quote?</h4>
@@ -1624,12 +1624,15 @@ function ImportedDivFAQ() {
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
                     </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">A 3D model (STEP or IGES) and a PDF drawing with tolerances, material and finish. If you only have a drawing, that works too.</p>
+                    </div>
                   </div>
                 </div>
               </div>
               <div className="ssr-variant">
                 <div className="framer-1lgk18b-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">Is there a minimum order?</h4>
@@ -1638,12 +1641,15 @@ function ImportedDivFAQ() {
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
                     </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">No. We make single prototypes and runs of 20,000. Very small orders carry a setup charge, and we will tell you what it is up front.</p>
+                    </div>
                   </div>
                 </div>
               </div>
               <div className="ssr-variant">
                 <div className="framer-1ewrzol-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">How long does a quote take?</h4>
@@ -1652,12 +1658,15 @@ function ImportedDivFAQ() {
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
                     </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">Most quotes go out within 48 hours. Complex assemblies or exotic materials can take three to four days.</p>
+                    </div>
                   </div>
                 </div>
               </div>
               <div className="ssr-variant">
                 <div className="framer-11yox23-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">Can you sign an NDA?</h4>
@@ -1666,12 +1675,15 @@ function ImportedDivFAQ() {
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
                     </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">Yes, before you send anything. We also handle ITAR-controlled drawings and data under our NIST 800-171 controls.</p>
+                    </div>
                   </div>
                 </div>
               </div>
               <div className="ssr-variant">
                 <div className="framer-16m5cau-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">What inspection comes with my parts?</h4>
@@ -1680,12 +1692,15 @@ function ImportedDivFAQ() {
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
                     </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">Every order ships with a certificate of conformance and material certs. First article reports and CMM data are available on request and standard for aerospace.</p>
+                    </div>
                   </div>
                 </div>
               </div>
               <div className="ssr-variant">
                 <div className="framer-1gpd75y-container flex-none">
-                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0}>
+                  <div className="framer-2QOht framer-n6NnA framer-fyJ5e framer-1rig5qs items-start flex-col flex-nowrap gap-[14px] [overflow:var(--overflow-clip-fallback,clip)] [place-content:flex-start] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5b0a3aea-f48c-4a98-87fd-fcc9ae7fb4e8)", "--border-left-width": "0px", "--border-right-width": "0px", "--border-style": "solid", "--border-top-width": "0px", backgroundColor: "rgba(255, 255, 255, 0)", width: "100%" } as CSSProperties} data-border="true" data-framer-name="Closed" tabIndex={0} role="button" aria-expanded="{open}" onClick={(event) => toggleImportedFaq(event.currentTarget)} onKeyDown={(event) => handleImportedFaqKeyDown(event, toggleImportedFaq)}>
                     <div className="framer-3oa0l9 items-center flex-none flex-row flex-nowrap gap-[24px] content-center justify-start [opacity:1]">
                       <div className="framer-18kxl6r [word-break:break-word] [opacity:1]" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
                         <h4 className="framer-text framer-styles-preset-o717sz" dir="auto">Do you ship outside the US?</h4>
@@ -1693,6 +1708,9 @@ function ImportedDivFAQ() {
                       <div className="framer-ko7v4r items-center flex-none flex-row flex-nowrap place-content-center [gap:0] [opacity:1]" style={{ "--border-bottom-width": "1px", "--border-color": "var(--token-5939b6e8-c7b7-4183-b364-1cb96b31a577)", "--border-left-width": "1px", "--border-right-width": "1px", "--border-style": "solid", "--border-top-width": "1px", transform: "none" } as CSSProperties} data-border="true">
                         <div className="framer-1lt9837 flex-none [opacity:1]" style={{ backgroundColor: "var(--token-ab9822d0-6a79-4eff-a76c-5dce717d8ba4)", mask: "url(\"/site-assets/83e766ebeef878b3-bf188044e06c3fb25c5e6af77c0740c4.png\") center center / cover no-repeat alpha" } as CSSProperties} data-framer-name="Glyph" />
                       </div>
+                    </div>
+                    <div className="framer-zdqu8q" data-framer-name="Answer" hidden>
+                      <p className="framer-text framer-styles-preset-bem8xy" dir="auto">Yes, to Canada and Mexico every week and further on request. Parts under ITAR stay in the US.</p>
                     </div>
                   </div>
                 </div>
