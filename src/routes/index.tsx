@@ -226,6 +226,81 @@ function ImportedNavNavWrap() {
   );
 }
 
+function ImportedMobileNav() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [menuOpen]);
+
+  const closeMenu = () => setMenuOpen(false);
+
+  return (
+    <div className="site-mobile-nav">
+      <div className="site-mobile-nav__bar">
+        <a className="site-mobile-nav__brand" href="/" aria-label="Datum home">
+          <span className="site-mobile-nav__mark" aria-hidden="true" />
+          <span>Datum</span>
+        </a>
+        <Button
+          ref={menuButtonRef}
+          type="button"
+          variant="outline"
+          size="sm"
+          className="site-mobile-nav__toggle"
+          aria-expanded={menuOpen}
+          aria-controls="site-mobile-navigation"
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          {menuOpen ? "Close" : "Menu"}
+        </Button>
+      </div>
+      {menuOpen && (
+        <nav
+          id="site-mobile-navigation"
+          className="site-mobile-nav__drawer"
+          aria-label="Main navigation"
+        >
+          <div className="site-mobile-nav__links">
+            {[
+              ["Capabilities", "/capabilities"],
+              ["Industries", "/industries"],
+              ["Equipment", "/equipment"],
+              ["Quality", "/quality"],
+              ["Projects", "/projects"],
+              ["About", "/about"],
+              ["Careers", "/careers"],
+              ["News", "/news"],
+              ["Contact", "/contact"],
+            ].map(([label, href]) => (
+              <a className="site-mobile-nav__link" href={href} key={href} onClick={closeMenu}>
+                {label}
+              </a>
+            ))}
+          </div>
+          <a className="site-mobile-nav__quote" href="/quote" onClick={closeMenu}>
+            Request a quote <span aria-hidden="true">→</span>
+          </a>
+          <a className="site-mobile-nav__phone" href="tel:+18155550187">
+            (815) 555-0187
+          </a>
+        </nav>
+      )}
+    </div>
+  );
+}
+
 function ImportedDivHero() {
   return (
     <div className="framer-2g4n8j items-center flex-none flex-col flex-nowrap content-center justify-end [gap:0] [overflow:var(--overflow-clip-fallback,clip)]">
