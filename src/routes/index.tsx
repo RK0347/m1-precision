@@ -1,11 +1,29 @@
 import type { CSSProperties } from "react";
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useSyncExternalStore } from "react";
 import { createFileRoute } from "@tanstack/react-router";
+import { Button } from "@/components/ui/button";
 import capturedCSS from "../styles/site.css?raw";
 
 export const Route = createFileRoute("/")({
-  head: () => ({ meta: [{ title: "Datum: Free Manufacturing Website Template for Framer" }] }),
+  head: () => ({
+    meta: [
+      { title: "Datum Precision | CNC Manufacturing" },
+      {
+        name: "description",
+        content:
+          "CNC machining, sheet metal, and assembly for aerospace, medical, and energy teams. Request a written manufacturing quote within 48 hours.",
+      },
+      { property: "og:title", content: "Datum Precision | CNC Manufacturing" },
+      {
+        property: "og:description",
+        content:
+          "CNC machining, sheet metal, and assembly for aerospace, medical, and energy teams. Request a written manufacturing quote within 48 hours.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   staticData: { importedDocument: { html: { "className": "lenis lenis-smooth", "lang": "en" }, body: {  } } },
   component: Index,
 });
@@ -25,6 +43,7 @@ function Index() {
             <div style={{ width: "1px", height: "1px", pointerEvents: "none" }} />
           </div>
           <ImportedNavNavWrap />
+          <ImportedMobileNav />
           <a className="framer-1um6z33 framer-186p5ya items-center flex-none flex-row flex-nowrap gap-[8px] place-content-center [bottom:calc(calc(100%_-_min(var(--framer-viewport-height,100%),100%))_+_20px)] [box-shadow:0_0_0_1px_#ffffff38] [order:-996] [will-change:var(--framer-will-change-effect-override,transform)] [z-index:9]" href="https://framer.link/nLSm5w8" target="_blank">
             <div className="framer-ktntd8" style={{ transform: "none" }} data-framer-component-type="RichTextContainer">
               <p className="framer-text" style={{ "--font-selector": "R0Y7TW9uYSBTYW5zLTYwMA==", "--framer-font-family": "\"Mona Sans\", \"Mona Sans Placeholder\", sans-serif", "--framer-font-weight": "600", "--framer-letter-spacing": "-0.01em", "--framer-text-color": "rgb(255, 255, 255)" } as CSSProperties} dir="auto">Use this free template ↗</p>
