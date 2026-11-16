@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep M1 Precisions page copy and business content in one shared data module, with page shells, navigation, and footer reused across file-based routes so facts and labels stay consistent.
