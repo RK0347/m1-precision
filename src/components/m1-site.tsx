@@ -125,8 +125,8 @@ export function SiteFooter() {
         <div className="m1-footer__contact">
           <p className="m1-footer__label">Contact</p>
           <p>{company.address}</p>
-          <a href="tel:placeholder">{company.phone}</a>
-          <a href="mailto:placeholder@example.invalid">{company.email}</a>
+          <p>{company.phone}</p>
+          <p>{company.email}</p>
         </div>
       </div>
       <div className="m1-footer__bottom">
@@ -176,7 +176,13 @@ export function SectionHeading({
   );
 }
 
-export function TextLink({ to, children }: { to: "/contact" | "/capabilities"; children: ReactNode }) {
+export function TextLink({
+  to,
+  children,
+}: {
+  to: "/contact" | "/capabilities" | "/about" | "/machinery-quality" | "/industries-applications";
+  children: ReactNode;
+}) {
   return (
     <Link className="m1-text-link" to={to}>
       {children} <ArrowRight aria-hidden="true" />

@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, ArrowUpRight, Check } from "lucide-react";
+import type { ReactNode } from "react";
 
 import componentsImage from "@/assets/m1-precision-components.jpg";
 import factoryImage from "@/assets/m1-manufacturing-floor.jpg";
@@ -356,7 +357,7 @@ function InteriorPage({
   eyebrow: string;
   title: string;
   description: string;
-  children: React.ReactNode;
+  children: ReactNode;
 }) {
   return (
     <>
