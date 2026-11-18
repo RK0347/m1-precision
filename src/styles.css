@@ -754,6 +754,23 @@
   display: none;
 }
 
+.m1-certification-strip {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.45fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 28px max(40px, calc((100% - 1360px) / 2));
+  border-top: 1px solid var(--m1-line);
+  background: var(--m1-paper-deep);
+}
+
+.m1-certification-strip > p:last-child {
+  margin: 0;
+  color: var(--m1-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .m1-cta-band {
   display: flex;
   align-items: center;
@@ -1468,6 +1485,12 @@
   .m1-process-step:last-child > svg {
     position: static;
     display: block;
+  }
+
+  .m1-certification-strip {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 24px 20px;
   }
 
   .m1-cta-band {
