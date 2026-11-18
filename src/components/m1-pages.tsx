@@ -152,6 +152,11 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="m1-certification-strip" aria-label="Quality and certifications">
+        <Eyebrow>Quality & certifications</Eyebrow>
+        <p>[PLACEHOLDER: verified quality standards and certifications to be supplied by M1 Precisions.]</p>
+      </section>
+
       <section className="m1-cta-band">
         <div>
           <Eyebrow>M1 Precisions · Hyderabad</Eyebrow>
@@ -338,9 +343,9 @@ export function ContactPage() {
               Part / drawing details
               <textarea placeholder="[PLACEHOLDER: add enquiry fields after company review]" readOnly />
             </label>
-            <button className="m1-rfq-preview__button" type="button" disabled>
+            <Button className="m1-rfq-preview__button" type="button" disabled>
               Request a Quote <ArrowRight aria-hidden="true" />
-            </button>
+            </Button>
           </form>
         </div>
       </section>
