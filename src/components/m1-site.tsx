@@ -49,12 +49,15 @@ export function SiteHeader({ activePath }: { activePath: string }) {
               {item.label}
             </Link>
           ))}
+          <Button className="m1-header__cta" asChild>
+            <Link
+              to="/contact"
+              aria-current={activePath === "/contact" ? "page" : undefined}
+            >
+              Get a Quote <ArrowRight aria-hidden="true" />
+            </Link>
+          </Button>
         </nav>
-        <Button className="m1-header__cta" asChild>
-          <Link to="/contact">
-            Get a Quote <ArrowRight aria-hidden="true" />
-          </Link>
-        </Button>
         <Button
           ref={toggleRef}
           className="m1-menu-toggle"
