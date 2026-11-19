@@ -288,7 +288,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(12px, 1.5vw, 26px);
+  gap: clamp(18px, 2vw, 30px);
 }
 
 .m1-nav-link {
@@ -1285,6 +1285,35 @@
     height: 17px;
     color: var(--m1-accent);
   }
+
+.m1-mobile-nav__cta {
+  display: flex;
+  width: 100%;
+  min-height: 50px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding-inline: 16px;
+  border: 1px solid var(--m1-ink);
+  border-radius: 0;
+  background: var(--m1-ink);
+  color: var(--m1-white);
+  font-family: var(--m1-display-font);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.m1-mobile-nav__cta:hover {
+  border-color: var(--m1-accent);
+  background: var(--m1-accent);
+  color: var(--m1-white);
+}
+
+.m1-mobile-nav__cta svg {
+  width: 16px;
+  height: 16px;
+}
 
   .m1-mobile-nav__location {
     margin: 18px 0 0;

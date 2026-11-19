@@ -16,6 +16,15 @@ export const navigation = [
   { label: "Contact", href: "/contact" },
 ] as const;
 
+export const mainNavigation = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Capabilities", href: "/capabilities" },
+  { label: "Quality", href: "/machinery-quality" },
+  { label: "Industries", href: "/industries-applications" },
+  { label: "Get a Quote", href: "/contact" },
+] as const;
+
 export const services = [
   {
     number: "01",
