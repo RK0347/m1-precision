@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { company, navigation } from "@/data/m1-content";
+import { company, mainNavigation, navigation } from "@/data/m1-content";
 
 export function Brand() {
   return (
@@ -39,7 +39,7 @@ export function SiteHeader({ activePath }: { activePath: string }) {
       <div className="m1-header__inner">
         <Brand />
         <nav className="m1-desktop-nav" aria-label="Main navigation">
-          {navigation.map((item) => (
+          {mainNavigation.slice(0, 5).map((item) => (
             <Link
               className="m1-nav-link"
               aria-current={activePath === item.href ? "page" : undefined}
@@ -49,12 +49,15 @@ export function SiteHeader({ activePath }: { activePath: string }) {
               {item.label}
             </Link>
           ))}
+          <Button className="m1-header__cta" asChild>
+            <Link
+              to="/contact"
+              aria-current={activePath === "/contact" ? "page" : undefined}
+            >
+              Get a Quote <ArrowRight aria-hidden="true" />
+            </Link>
+          </Button>
         </nav>
-        <Button className="m1-header__cta" asChild>
-          <Link to="/contact">
-            Request a Quote <ArrowRight aria-hidden="true" />
-          </Link>
-        </Button>
         <Button
           ref={toggleRef}
           className="m1-menu-toggle"
@@ -75,7 +78,7 @@ export function SiteHeader({ activePath }: { activePath: string }) {
           className="m1-mobile-nav"
           aria-label="Mobile navigation"
         >
-          {navigation.map((item) => (
+          {mainNavigation.slice(0, 5).map((item) => (
             <Link
               className="m1-mobile-nav__link"
               aria-current={activePath === item.href ? "page" : undefined}
@@ -86,6 +89,11 @@ export function SiteHeader({ activePath }: { activePath: string }) {
               {item.label} <ArrowUpRight aria-hidden="true" />
             </Link>
           ))}
+          <Button className="m1-mobile-nav__cta" asChild>
+            <Link to="/contact">
+              Get a Quote <ArrowRight aria-hidden="true" />
+            </Link>
+          </Button>
           <p className="m1-mobile-nav__location">{company.location}</p>
         </nav>
       )}
