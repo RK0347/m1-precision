@@ -1,3 +1,9 @@
+import aerospaceIndustryImage from "@/assets/m1-industry-aerospace.jpg";
+import automotiveIndustryImage from "@/assets/m1-industry-automotive.jpg";
+import energyIndustryImage from "@/assets/m1-industry-energy.jpg";
+import engineeringIndustryImage from "@/assets/m1-industry-engineering.jpg";
+import machineryIndustryImage from "@/assets/m1-industry-machinery.jpg";
+
 export const company = {
   name: "M1 Precisions",
   location: "Hyderabad, Telangana, India",
@@ -53,12 +59,47 @@ export const services = [
   },
 ] as const;
 
-export const targetIndustries = [
-  "Industrial procurement",
-  "OEM manufacturing",
-  "Automotive",
-  "Engineering",
-  "Industrial equipment",
+export const featuredIndustries = [
+  {
+    number: "01",
+    title: "Automotive & Mobility",
+    image: automotiveIndustryImage,
+  },
+  {
+    number: "02",
+    title: "Industrial Machinery & Equipment",
+    image: machineryIndustryImage,
+  },
+  {
+    number: "03",
+    title: "Energy & Infrastructure",
+    image: energyIndustryImage,
+  },
+  {
+    number: "04",
+    title: "Aerospace & Defence",
+    image: aerospaceIndustryImage,
+  },
+  {
+    number: "05",
+    title: "Engineering & Technology",
+    image: engineeringIndustryImage,
+  },
+] as const;
+
+export const allIndustries = [
+  { number: "01", title: "Automotive & Electric Vehicles" },
+  { number: "02", title: "Aerospace & Aviation" },
+  { number: "03", title: "Industrial Machinery & Equipment" },
+  { number: "04", title: "Oil, Gas & Petrochemicals" },
+  { number: "05", title: "Power Generation & Renewable Energy" },
+  { number: "06", title: "Electrical & Electronics" },
+  { number: "07", title: "Robotics & Industrial Automation" },
+  { number: "08", title: "Construction & Heavy Equipment" },
+  { number: "09", title: "Agriculture & Farm Machinery" },
+  { number: "10", title: "Medical & Healthcare Equipment" },
+  { number: "11", title: "Railways & Transportation" },
+  { number: "12", title: "Tooling, Dies & Moulds" },
 ] as const;
 
 export const processSteps = [
@@ -77,7 +118,7 @@ export const siteCopy = {
   interiorCtaTitle: "Have a part to manufacture?",
   interiorCtaDescription: "Contact M1 Precisions to discuss your requirement.",
   interiorEnquiryLink: "Start an enquiry",
-  visualOnlyNotice: "Preview only. This form does not send enquiries.",
+  visualOnlyNotice: "Preview only. This form does not send enquiries or upload attachments.",
 } as const;
 
 export const pageCopy = {
@@ -100,7 +141,7 @@ export const pageCopy = {
     industriesEyebrow: "Industries & applications",
     industriesLink: "View industries",
     industriesDescription:
-      "M1 Precisions is positioned to support industrial buyers, OEM manufacturers, automotive companies, engineering companies, and industrial equipment manufacturers.",
+      "Explore the industries and application areas relevant to precision machined components.",
     machineryTitle: "Machinery & quality",
     machineryEyebrow: "Machinery & quality",
     machineryLink: "Machinery & Quality",
@@ -159,13 +200,11 @@ export const pageCopy = {
   industries: {
     title: "Industries & Applications | M1 Precisions",
     description:
-      "Industries and applications M1 Precisions is positioned to support, including automotive, OEM, engineering, and industrial equipment manufacturing.",
+      "Explore twelve industries and application areas relevant to precision machining and component manufacturing.",
     eyebrow: "Industries & applications",
     heading: "Precision parts for industrial applications.",
     body:
-      "M1 Precisions is positioned to serve the industrial buyers and manufacturing teams identified for the business. Specific applications and customer examples can be added when verified.",
-    applicationPlaceholder:
-      "[PLACEHOLDER: component examples and applications confirmed by M1 Precisions.]",
+      "Explore the sectors M1 Precisions is positioned to support. Specific applications and customer examples can be added when verified.",
     contactPrompt: "Discuss your application with M1 Precisions.",
     contactLink: "Contact the team",
   },
@@ -176,7 +215,7 @@ export const pageCopy = {
     eyebrow: "Contact / request a quote",
     heading: "Start a conversation about your component.",
     body:
-      "Contact details and the request form below are placeholders until M1 Precisions supplies its official information. The form is a visual preview and does not send enquiries.",
+      "Share your contact details and component requirements. This quote form is a visual preview and does not send enquiries or attachments.",
     detailsLabel: "Contact details",
     locationLabel: "Location",
     phoneLabel: "Phone",
@@ -185,13 +224,19 @@ export const pageCopy = {
     contactPlaceholderNote: "[PLACEHOLDER: replace with official M1 Precisions contact details.]",
     formEyebrow: "Request for quote",
     formTitle: "Share your component requirement.",
-    nameLabel: "Full name",
-    namePlaceholder: "Your name",
-    businessLabel: "Company",
-    businessPlaceholder: "Company name",
+    nameLabel: "Name",
+    namePlaceholder: "Your full name",
+    businessLabel: "Company name",
+    businessPlaceholder: "Your company name",
+    emailLabel: "Email ID",
     emailPlaceholder: "you@company.com",
-    phonePlaceholder: "[PLACEHOLDER: phone number]",
-    enquiryLabel: "Part / drawing details",
-    enquiryPlaceholder: "[PLACEHOLDER: add enquiry fields after company review]",
+    phoneLabel: "Phone number",
+    phonePlaceholder: "Include country code if applicable",
+    drawingLabel: "Attach a drawing file",
+    drawingGuidance: "Accepted file types: STEP, STP, IGES, IGS, DXF, DWG, PDF.",
+    materialLabel: "Material required",
+    materialPlaceholder: "Enter material type or grade",
+    quantityLabel: "Quantity",
+    quantityPlaceholder: "Enter quantity",
   },
 } as const;

@@ -7,11 +7,13 @@ import factoryImage from "@/assets/m1-manufacturing-floor.jpg";
 import inspectionImage from "@/assets/m1-quality-inspection.jpg";
 import { Button } from "@/components/ui/button";
 import {
+  allIndustries,
   company,
+  featuredIndustries,
   pageCopy,
   processSteps,
   services,
-  targetIndustries,
+  siteCopy,
 } from "@/data/m1-content";
 import { Eyebrow, SectionHeading, TextLink } from "@/components/m1-site";
 
@@ -107,12 +109,27 @@ export function HomePage() {
           <TextLink to="/industries-applications">View industries</TextLink>
         </div>
         <div className="m1-industries__grid">
-          {targetIndustries.map((industry, index) => (
-            <div className="m1-industry" key={industry}>
-              <span>0{index + 1}</span>
-              <h3>{industry}</h3>
-              <ArrowUpRight aria-hidden="true" />
-            </div>
+          {featuredIndustries.map((industry) => (
+            <Link
+              className="m1-industry-card"
+              key={industry.number}
+              to="/industries-applications"
+            >
+              <span className="m1-industry-card__image">
+                <img
+                  src={industry.image}
+                  width={1472}
+                  height={1104}
+                  alt=""
+                  loading="lazy"
+                />
+              </span>
+              <span className="m1-industry-card__content">
+                <span className="m1-industry-card__number">{industry.number}</span>
+                <span className="m1-industry-card__title">{industry.title}</span>
+                <ArrowUpRight aria-hidden="true" />
+              </span>
+            </Link>
           ))}
         </div>
       </section>
@@ -275,11 +292,10 @@ export function IndustriesPage() {
   return (
     <InteriorPage eyebrow={copy.eyebrow} title={copy.heading} description={copy.body}>
       <section className="m1-industry-detail-grid">
-        {targetIndustries.map((industry, index) => (
-          <article className="m1-industry-detail" key={industry}>
-            <span>0{index + 1}</span>
-            <h2>{industry}</h2>
-            <p>{copy.applicationPlaceholder}</p>
+        {allIndustries.map((industry) => (
+          <article className="m1-industry-detail" key={industry.number}>
+            <span>{industry.number}</span>
+            <h2>{industry.title}</h2>
           </article>
         ))}
       </section>
@@ -294,57 +310,99 @@ export function IndustriesPage() {
 export function ContactPage() {
   const copy = pageCopy.contact;
   return (
-    <InteriorPage eyebrow={copy.eyebrow} title={copy.heading} description={copy.body}>
+    <InteriorPage
+      eyebrow={copy.eyebrow}
+      title={copy.heading}
+      description={copy.body}
+      showCtaBand={false}
+    >
       <section className="m1-contact-grid">
         <div className="m1-contact-details" id="phone">
-          <Eyebrow>Contact details</Eyebrow>
+          <Eyebrow>{copy.detailsLabel}</Eyebrow>
           <dl>
             <div>
-              <dt>Location</dt>
+              <dt>{copy.locationLabel}</dt>
               <dd>{company.address}</dd>
             </div>
             <div>
-              <dt>Phone</dt>
+              <dt>{copy.phoneLabel}</dt>
               <dd>{company.phone}</dd>
             </div>
             <div>
-              <dt>Email</dt>
+              <dt>{copy.emailLabel}</dt>
               <dd>{company.email}</dd>
             </div>
             <div>
-              <dt>Business hours</dt>
+              <dt>{copy.hoursLabel}</dt>
               <dd>{company.hours}</dd>
             </div>
           </dl>
-          <p className="m1-placeholder-note">Replace placeholders with official M1 Precisions contact details.</p>
+          <p className="m1-placeholder-note">{copy.contactPlaceholderNote}</p>
         </div>
         <div className="m1-rfq-preview" aria-label="Visual-only request for quote form">
-          <Eyebrow>Request for quote</Eyebrow>
-          <h2>Share your component requirement.</h2>
-          <p className="m1-form-notice">Preview only. This form does not send enquiries.</p>
-          <form>
+          <Eyebrow>{copy.formEyebrow}</Eyebrow>
+          <h2>{copy.formTitle}</h2>
+          <p className="m1-form-notice">{siteCopy.visualOnlyNotice}</p>
+          <form onSubmit={(event) => event.preventDefault()}>
             <label>
-              Full name
-              <input type="text" placeholder="Your name" readOnly />
+              {copy.nameLabel}
+              <input type="text" name="name" autoComplete="name" placeholder={copy.namePlaceholder} required />
             </label>
             <label>
-              Company
-              <input type="text" placeholder="Company name" readOnly />
+              {copy.businessLabel}
+              <input
+                type="text"
+                name="company"
+                autoComplete="organization"
+                placeholder={copy.businessPlaceholder}
+                required
+              />
             </label>
             <label>
-              Email
-              <input type="email" placeholder="you@company.com" readOnly />
+              {copy.emailLabel}
+              <input type="email" name="email" autoComplete="email" placeholder={copy.emailPlaceholder} required />
             </label>
             <label>
-              Phone
-              <input type="tel" placeholder="[PLACEHOLDER: phone number]" readOnly />
+              {copy.phoneLabel}
+              <input
+                type="tel"
+                name="phone"
+                autoComplete="tel"
+                placeholder={copy.phonePlaceholder}
+                required
+              />
             </label>
             <label className="m1-rfq-preview__wide">
-              Part / drawing details
-              <textarea placeholder="[PLACEHOLDER: add enquiry fields after company review]" readOnly />
+              {copy.drawingLabel}
+              <input
+                type="file"
+                name="drawing"
+                accept=".step,.stp,.iges,.igs,.dxf,.dwg,.pdf"
+                aria-describedby="m1-drawing-guidance"
+                required
+              />
+              <span className="m1-rfq-preview__helper" id="m1-drawing-guidance">
+                {copy.drawingGuidance}
+              </span>
+            </label>
+            <label>
+              {copy.materialLabel}
+              <input type="text" name="material" placeholder={copy.materialPlaceholder} required />
+            </label>
+            <label>
+              {copy.quantityLabel}
+              <input
+                type="number"
+                name="quantity"
+                min="1"
+                step="1"
+                inputMode="numeric"
+                placeholder={copy.quantityPlaceholder}
+                required
+              />
             </label>
             <Button className="m1-rfq-preview__button" type="button" disabled>
-              Request a Quote <ArrowRight aria-hidden="true" />
+              {siteCopy.quoteCta} <ArrowRight aria-hidden="true" />
             </Button>
           </form>
         </div>
@@ -358,11 +416,13 @@ function InteriorPage({
   title,
   description,
   children,
+  showCtaBand = true,
 }: {
   eyebrow: string;
   title: string;
   description: string;
   children: ReactNode;
+  showCtaBand?: boolean;
 }) {
   return (
     <>
@@ -378,18 +438,20 @@ function InteriorPage({
         </Link>
       </section>
       {children}
-      <section className="m1-cta-band">
-        <div>
-          <Eyebrow>M1 Precisions</Eyebrow>
-          <h2>Have a part to manufacture?</h2>
-          <p>Contact M1 Precisions to discuss your requirement.</p>
-        </div>
-        <Button asChild>
-          <Link to="/contact">
-            Request a Quote <ArrowRight aria-hidden="true" />
-          </Link>
-        </Button>
-      </section>
+      {showCtaBand && (
+        <section className="m1-cta-band">
+          <div>
+            <Eyebrow>M1 Precisions</Eyebrow>
+            <h2>Have a part to manufacture?</h2>
+            <p>Contact M1 Precisions to discuss your requirement.</p>
+          </div>
+          <Button asChild>
+            <Link to="/contact">
+              Request a Quote <ArrowRight aria-hidden="true" />
+            </Link>
+          </Button>
+        </section>
+      )}
     </>
   );
 }
