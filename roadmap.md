@@ -1,0 +1,4 @@
+- [x] Replace homepage industry list with five image-led featured sectors.
+- [x] Show the requested twelve sectors on the Industries page.
+- [x] Remove the Contact page's bottom CTA band and add editable visual-only RFQ fields for drawings, material, and quantity.
+- [ ] Verify desktop/mobile rendering, industry counts and labels, form interactions, and build status.
