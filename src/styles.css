@@ -639,11 +639,6 @@
 }
 
 .m1-service-item > a svg,
-.m1-industry > svg {
-  width: 17px;
-  height: 17px;
-}
-
 .m1-industries__grid {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
